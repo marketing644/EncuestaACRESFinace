@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encuesta de Satisfacción | ACRES Finance</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --acres-navy: #0a1f44; /* Azul corporativo */
+            --acres-gold: #b0925a; /* Dorado/Ocre branding */
+            --bg-light: #f4f7f9;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--acres-navy);
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            max-width: 650px;
+            width: 100%;
+            background: var(--white);
+            padding: 40px;
+            border-top: 6px solid var(--acres-gold);
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .logo-placeholder {
+            font-weight: 600;
+            font-size: 24px;
+            letter-spacing: 2px;
+            color: var(--acres-navy);
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            font-size: 22px;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        p.subtitle {
+            font-size: 14px;
+            color: #666;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 10px;
+            font-size: 15px;
+        }
+
+        input[type="text"], 
+        input[type="email"], 
+        select, 
+        textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            box-sizing: border-box;
+            font-family: inherit;
+            transition: border-color 0.3s;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: var(--acres-gold);
+        }
+
+        /* Estilo para Rating */
+        .rating-group {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 10px;
+        }
+
+        .rating-option {
+            text-align: center;
+        }
+
+        .rating-option input {
+            margin-bottom: 5px;
+            cursor: pointer;
+        }
+
+        button {
+            background-color: var(--acres-navy);
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 600;
+            width: 100%;
+            font-size: 16px;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background-color: #142d5e;
+        }
+
+        .footer {
+            margin-top: 30px;
+            font-size: 11px;
+            text-align: center;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <div class="logo-placeholder">ACRES <span style="color: var(--acres-gold)">FINANCE</span></div>
+        <h1>Encuesta de Servicio</h1>
+        <p class="subtitle">Su opinión es fundamental para mantener nuestros estándares de excelencia.</p>
+    </div>
+
+    <form id="surveyForm">
+        <div class="form-group">
+            <label>Nombre Completo</label>
+            <input type="text" placeholder="Ej. Juan Pérez" required>
+        </div>
+
+        <div class="form-group">
+            <label>¿Cómo calificaría la asesoría recibida?</label>
+            <div class="rating-group">
+                <div class="rating-option"><input type="radio" name="service" value="1"> 1<br><small>Pobre</small></div>
+                <div class="rating-option"><input type="radio" name="service" value="2"> 2</div>
+                <div class="rating-option"><input type="radio" name="service" value="3"> 3</div>
+                <div class="rating-option"><input type="radio" name="service" value="4"> 4</div>
+                <div class="rating-option"><input type="radio" name="service" value="5"> 5<br><small>Excelente</small></div>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label>¿Qué servicio utilizó hoy?</label>
+            <select>
+                <option value="">Seleccione una opción</option>
+                <option value="brokerage">Gestión de Activos</option>
+                <option value="corporate">Finanzas Corporativas</option>
+                <option value="consulting">Consultoría</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Comentarios Adicionales</label>
+            <textarea rows="4" placeholder="Su mensaje aquí..."></textarea>
+        </div>
+
+        <button type="submit">Enviar Respuestas</button>
+    </form>
+
+    <div class="footer">
+        © 2026 ACRES Finance. Todos los derechos reservados. <br>
+        Confidencialidad garantizada.
+    </div>
+</div>
+
+</body>
+</html>
